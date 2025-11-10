@@ -1,0 +1,147 @@
+*{
+    margin: 0px;
+    padding: 0PX;
+    
+}
+.haaye{
+    background-color: #0b0b0b;
+    margin-left: 60px;
+    margin-right: 60px;
+    height: 900px;
+}
+
+.hero{
+    display: flex;
+    gap: 30px;
+}
+.hero img{width: 300px;
+height: 300px;
+margin-left: 180px;
+margin-top: 20px;
+
+}
+
+.hero h1{
+    font-size: 50px;
+    color: #D4AF37;
+    margin-top: 20px;
+    margin-left: 150px;
+}
+.hero ol{
+    color: #D4AF37;
+    margin-top: -40px;
+    margin-left: 150px;
+
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+  
+}
+.text ol{
+    padding: 40px;
+}
+.uyo{
+    background-color: #0b0b0b;
+    border: 1px solid #D4AF37;
+    width: 300px;
+    height: 30px;
+    margin-left: 650px;
+    margin-top: -30px;
+
+}
+.uyo i{
+    color: #D4AF37;
+    font-size: 20px;
+    padding-left: 600px;
+    padding-top: 5px;
+    
+   
+}
+.ool{
+    display: flex;
+    gap: 30px;
+    color: #D4AF37;
+    margin-left: 650px;
+    margin-top: 20px;
+}
+.huh ul{
+    display: flex;
+    gap: 30px;
+    color: #D4AF37;
+    list-style: none;
+    margin-left: 830px;
+    margin-top: -15px;
+}
+.anag{
+    margin-top: 10px;
+    color: #D4AF37;
+    margin-left: 180px;
+}
+.anag h1{
+    font-size: 45px;
+    margin-top: -20px;
+}
+.tay{
+    display: flex;
+    gap: 20px;
+}
+.qor{
+  margin-top: 10px;
+}
+.qor p{
+    background-color: #0b0b0b;
+    border:1px solid #D4AF37;
+    width: 200px;
+    height: 100px;
+    padding-left: 70px;
+    padding-top: 20px;
+    font-size: 20px;
+    
+}
+.footer{
+    color: #D4AF37;
+    margin-left: 180px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer img{
+    width: 100px;
+    height: 150px;
+    border-radius: 10px;
+    margin-left: 0px;
+    margin-top: 50px;
+    margin: 10px;
+ 
+}
+.left{
+    margin-left: -700px;
+    margin-top: 150px;
+}
+
+.right{
+    margin-right: 110px;
+    margin-top: 5px;
+}
+.right button{
+    width: 200px;
+    height: 50px;
+    border-radius: 5px;
+    color: #D4AF37;
+    background-color: #0b0b0b;
+    border: 1px solid #D4AF37;;
+    margin-top: 50px;
+    font-size: 20px;
+
+}
+.right input{
+    width: 200px;
+    height: 50px;
+    border-radius: 5px;
+    color: #D4AF37 ;
+    background-color: #0b0b0b;
+    border:0.5px solid  #D4AF37 ;
+
+    padding-left: 10px;
+}
